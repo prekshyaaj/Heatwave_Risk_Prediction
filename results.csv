@@ -1,0 +1,6 @@
+,MAE,RMSE,Precision,Recall,F1
+Baseline (today = tomorrow),0.953,1.33,0.778,0.778,0.778
+LSTM,0.964,1.327,0.248,1.0,0.397
+GRU,0.947,1.315,0.237,1.0,0.383
+CNN-LSTM,0.936,1.309,0.223,1.0,0.365
+LSTM (no weighted loss),0.909,1.278,0.0,0.0,0.0
